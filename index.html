@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trainer Hub — Registro</title>
+  <link rel="stylesheet" href="assets/style/main.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Pokédex Trainer Hub</h1>
+      <p>Registra tu perfil de Entrenador Pokémon para comenzar la aventura.</p>
+    </header>
+
+    <section aria-labelledby="registro-title">
+      <h2 id="registro-title">Registro de Entrenador</h2>
+
+      <form id="trainer-form" novalidate>
+        <div class="form-group">
+          <label for="trainerName">Nombre de Entrenador</label>
+          <input id="trainerName" name="trainerName" type="text" minlength="3" required />
+          <small class="error" id="err-name"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email de Entrenador</label>
+          <input id="email" name="email" type="email" required />
+          <small class="error" id="err-email"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="startDate">Fecha de Inicio de Aventura</label>
+          <input id="startDate" name="startDate" type="date" required />
+          <small class="error" id="err-date"></small>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Registrar y continuar</button>
+        </div>
+      </form>
+
+      <footer class="note">
+        <small>Al registrarte, tus datos se guardarán en <code>localStorage</code>.</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

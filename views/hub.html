@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trainer Hub — Tu Hub</title>
+  <link rel="stylesheet" href="../assets/style/main.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hub-header">
+      <h1 id="trainer-title">Trainer Hub</h1>
+      <button id="logout" class="btn">Cerrar sesión</button>
+    </header>
+
+    <section aria-labelledby="buscar-title" class="card">
+      <h2 id="buscar-title">Capturar Pokémon</h2>
+      <form id="search-form" class="search-form" novalidate>
+        <label for="pokemonName">Nombre de Pokémon</label>
+        <input id="pokemonName" type="text" placeholder="ej. pikachu" required />
+        <small class="error" id="err-search"></small>
+        <div class="actions">
+          <button type="submit" class="btn primary">Buscar</button>
+        </div>
+      </form>
+
+      <div id="preview" class="preview hidden" aria-live="polite">
+ 
+      </div>
+    </section>
+
+    <section aria-labelledby="equipo-title" class="card">
+      <h2 id="equipo-title">Tu Equipo</h2>
+      <ul id="team-list" class="team-list">
+    
+      </ul>
+    </section>
+  </main>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
