@@ -1,0 +1,1 @@
+# Examen-pr-ctico-Pok-dex-Trainer-Hub-
